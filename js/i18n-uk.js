@@ -94,7 +94,7 @@ export const UK = {
   'Starter pack': 'Стартовий пак',
   'Big pack': 'Великий пак',
   'The whole chest': 'Ціла скриня',
-  '40 base sounds': '40 звуків із бази',
+  '30 base sounds': '30 звуків із бази',
   '120 base sounds': '120 звуків із бази',
   'Base sounds': 'Звуки з бази',
   '20 unique': '20 унікальних',
@@ -103,7 +103,7 @@ export const UK = {
   '2 tracks · 3 jingles': '2 композиції · 3 джингли',
   '4 tracks · 6 jingles': '4 композиції · 6 джинглів',
   'Music and jingles to your plan': 'Музика й джингли за вашим планом',
-  '$725': '725 $',
+  '$1,000': '1 000 $',
   '$850': '850 $',
   '$1,275': '1 275 $',
   '$1,500': '1 500 $',
@@ -187,7 +187,7 @@ export const UK = {
   'First project': 'Перший проєкт',
   'Your gift: 10% off your first project, with any package. It goes with your request.': 'Ваш подарунок: −10% на перший проєкт для будь-якого пакета. Він буде у вашій заявці.',
   'Gift from the site': 'Подарунок із сайту',
-  '15% off the first project (Opening Act $725, Headliner $1,275)': '−15% на перший проєкт («Розігрів» — 725 $, «Хедлайнер» — 1 275 $)',
+  '15% off the first project (Opening Act $850, Headliner $1,275)': '−15% на перший проєкт («Розігрів» — 850 $, «Хедлайнер» — 1 275 $)',
 
   /* the Studio objects: boot, piano, console */
   'Pick a surface': 'Оберіть поверхню',
