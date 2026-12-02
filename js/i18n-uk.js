@@ -95,7 +95,7 @@ export const UK = {
   'Big pack': 'Великий пак',
   'The whole chest': 'Ціла скриня',
   '30 base sounds': '30 звуків із бази',
-  '120 base sounds': '120 звуків із бази',
+  '80 base sounds': '80 звуків із бази',
   'Base sounds': 'Звуки з бази',
   '20 unique': '20 унікальних',
   '50 unique': '50 унікальних',
@@ -105,8 +105,8 @@ export const UK = {
   'Music and jingles to your plan': 'Музика й джингли за вашим планом',
   '$1,000': '1 000 $',
   '$850': '850 $',
-  '$1,275': '1 275 $',
-  '$1,500': '1 500 $',
+  '$2,125': '2 125 $',
+  '$2,500': '2 500 $',
   'Cosmobot – Hyper Jump on the App Store': 'Cosmobot – Hyper Jump в App Store',
   'Game studio behind Cosmobot – Hyper Jump, a casual mobile game in which little robots hyper-jump from planet to planet.':
     'Ігрова студія, що створила Cosmobot – Hyper Jump: казуальну мобільну гру, де маленькі роботи гіперстрибками перелітають з планети на планету.',
@@ -187,7 +187,7 @@ export const UK = {
   'First project': 'Перший проєкт',
   'Your gift: 10% off your first project, with any package. It goes with your request.': 'Ваш подарунок: −10% на перший проєкт для будь-якого пакета. Він буде у вашій заявці.',
   'Gift from the site': 'Подарунок із сайту',
-  '15% off the first project (Opening Act $850, Headliner $1,275)': '−15% на перший проєкт («Розігрів» — 850 $, «Хедлайнер» — 1 275 $)',
+  '15% off the first project (Opening Act $850, Headliner $2,125)': '−15% на перший проєкт («Розігрів» — 850 $, «Хедлайнер» — 2 125 $)',
 
   /* the Studio objects: boot, piano, console */
   'Pick a surface': 'Оберіть поверхню',
