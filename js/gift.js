@@ -3,7 +3,7 @@
 //     capped, settling back on its own. Nothing has to be held, and a fast mouse never piles up
 //     motions: there is one spring, not one animation per move.
 //   - A click, a tap, Enter or Space opens it (no shaking needed): the lid flies off and a card with
-//     −15% comes out (round Z: −15% on the first project with Opening Act or Headliner: $850 and $2,125). After a moment the page takes the visitor to the contact form, once.
+//     −20% comes out (round Z: −20% on the first project with Opening Act or Headliner: $1,000 and $2,600). After a moment the page takes the visitor to the contact form, once.
 //   - The bonus is then shown in the form and goes with the request (a hidden field and a line in the
 //     email the form composes). The BONUS is remembered in this browser, so a reload keeps it in the
 //     form; the BOX is not: every page load starts with the gift closed, straight and ready to be shaken
@@ -14,7 +14,7 @@
 import { music, sound } from './music/sound.js';
 
 const KEY = 'sfx-gift';
-const VALUE = 'Gift: 15% off the first project (Opening Act $850, Headliner $2,125)';
+const VALUE = 'Gift: 20% off the first project (Opening Act $1,000, Headliner $2,600)';
 const remembered = () => { try { return localStorage.getItem(KEY) === '1'; } catch { return false; } };
 const remember = () => { try { localStorage.setItem(KEY, '1'); } catch { /* private mode: only this visit */ } };
 
@@ -76,11 +76,11 @@ export function initGift({ reduce }) {
     if (opened) { goToForm(); return; }               // opened before: a click simply takes you there
     opened = true;
     root.classList.add('is-open');
-    box.setAttribute('aria-label', 'Your gift: 15% off your first project');
+    box.setAttribute('aria-label', 'Your gift: 20% off your first project');
     tilt = vel = hop = hopV = 0; paint();
     remember();
     applyBonusToForm(true);
-    live.textContent = '15% off your first project with Opening Act or Headliner. Taking you to the contact form.';
+    live.textContent = '20% off your first project with Opening Act or Headliner. Taking you to the contact form.';
     if (sound.live) chime();
     pending = setTimeout(() => { pending = 0; goToForm(); }, reduce.matches ? 1000 : 2000);
   });
